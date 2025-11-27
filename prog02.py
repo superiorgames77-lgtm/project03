@@ -1,0 +1,3 @@
+message = "Дратути!"
+print(message)
+
